@@ -18,3 +18,17 @@ mobileLinks.forEach(function (link) {
 // =========================================================
 // Tulis kode JavaScript tambahan kamu di bawah baris ini
 // =========================================================
+
+// 3. Mengisi tahun copyright secara otomatis sesuai tahun berjalan
+const yearElement = document.getElementById("current-year");
+if (yearElement) {
+  yearElement.textContent = new Date().getFullYear();
+}
+
+// 4. Menampilkan sapaan saat tombol greeting di Hero diklik
+const greetingBtn = document.getElementById("greeting-btn");
+if (greetingBtn) {
+  greetingBtn.addEventListener("click", () => {
+    alert("Halo! Selamat datang di portofolio saya.");
+  });
+}
